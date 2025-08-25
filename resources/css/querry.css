@@ -1,0 +1,120 @@
+/* big tablets 1200px */
+@media only screen and (max-width: 1200px) {
+    .hero-text-box {
+        width: 100%;
+        padding: 0 0.125rem;
+    }   
+    .row {
+        padding: 0 0.125rem;
+    } 
+}
+
+/* small tablets to big tablets 768px to 1024px */
+@media only screen and (max-width: 1024px) {
+    .long-copy {
+        width: 80%;
+        margin-left: 10%;
+    }
+    body {
+        font-size: 1.125rem;
+    }
+    section {
+        padding: 3.75rem 0;
+    }
+    .steps-box {
+        margin-top: 0.625rem;
+    }
+    .steps-box:last-child {
+        margin-top: 0.625rem;
+    }
+    .work-step {
+        margin-bottom: 2.5rem;
+    }
+    .work-step:last-of-type {
+        margin-bottom: 3.75rem;
+    }
+    .app-screen {
+        width: 50%;
+    }
+    .icon-small {
+        width: 1.0625rem;
+        margin-right: 0.3125rem;
+    }
+    .city-feature {
+        font-size: 90%;
+    }
+    .plan-box {
+        width: 100%;
+        margin-left: 0%;
+    }
+    .plan-price {
+        font-size: 2.5rem;
+    }
+    .contact-form {
+        width: 80%;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .container {
+        max-width: 100%;
+    }
+    .main-nav ul {
+        backdrop-filter: blur(0.3125rem);
+        position: relative;
+        z-index: 2;
+        background-color: #8888888e;
+        padding: 0 0.625rem;
+        border-radius: 0 0 0.3125rem 0.3125rem;
+    }
+}
+
+/* small phone to small tablets 481px to 767px */
+@media only screen and (max-width: 768px) {
+    body {
+        font-size: 1rem;
+    }
+    section {    
+        padding: 1.875rem 0;
+    }
+    .row,
+    .hero-text-box {
+        padding: 0 4%;
+    }
+    .row .col-md-3,
+    .row .col-md-4,
+    .row .col-md-6,
+    .row .col-md-9 {
+        width: 100%;
+        margin: 0 0 0.25rem 0;
+    }
+    input[type=submit] {
+        margin: 0;
+    }
+    .app-screen {
+        width: 40%;
+    }
+    .work-step div {
+        height: 2.5rem;
+        width: 2.5rem;
+        margin-right: 0.9375rem;
+        padding: 0.25rem;
+        font-size: 1.2em;
+    }
+    .work-step {
+        margin-bottom: 1.25rem;
+    }
+    .work-step:last-of-type {
+        margin-bottom: 1.25rem;
+    }
+}
+
+/* small phone 0 to 480px */
+@media only screen and (max-width: 480px) {
+    section {
+        padding: 1.5625rem 0;
+    }
+    .contact-form {
+        width: 100%;
+    }
+}
